@@ -68,11 +68,6 @@ This project demonstrates:
 - Basic AI recommendation concepts
 - Pattern matching using logical rules
 
-## Author
-
-**Eman Fatima Kayani**
-
-BSc Computer Engineering Student
 
 ## Author
 
