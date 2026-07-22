@@ -33,12 +33,15 @@ The project implements a simple AI Recommendation System using rule-based logic.
 
 ## Project Structure
 
-```
+```text
 AI-Recommendation-Logic/
 │── recommendation_system.py
 │── README.md
 └── screenshots/
-    └── output.png
+    ├── output1.png
+    ├── output2.png
+    ├── output3.png
+    └── output4.png
 ```
 
 ## How to Run
@@ -52,20 +55,6 @@ AI-Recommendation-Logic/
 ```bash
 python recommendation_system.py
 ```
-
-## Output
-
-The program displays:
-
-- Welcome message
-- Available interest categories
-- User input prompt
-- Personalized recommendations
-- Error message for invalid input
-
-## Output Screenshot
-
-![Project Output](screenshots/output.png)
 
 ## Learning Outcomes
 
