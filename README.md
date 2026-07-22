@@ -74,4 +74,10 @@ This project demonstrates:
 
 BSc Computer Engineering Student
 
-DecodeLabs Artificial Intelligence Intern
+## Author
+
+**Eman Fatima Kayani**
+
+BSc Computer Engineering Student
+
+Artificial Intelligence Intern | DecodeLabs
